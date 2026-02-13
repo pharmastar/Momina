@@ -1,0 +1,5 @@
+{
+  "name": "Medico Web",
+  "description": "A modern web application that provides complete drug profiles, including uses, side effects, interactions, and a dose calculator. It uses AI to fetch up-to-date, medically accurate information.",
+  "requestFramePermissions": []
+}
